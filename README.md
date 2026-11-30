@@ -1,4 +1,4 @@
-﻿# ImplicateX.TinyCLR.Drivers.Expander.Mcp23017
+﻿# HomeLabsOne.TinyCLR.Drivers.Expander.Mcp23017
 
 🔌`TinyCLR` driver for the `MCP23017/MCP23S17` 16-bit GPIO expander.
 
